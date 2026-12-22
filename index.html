@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Panetteria, pizzeria e rosticceria artigianale con 5 sedi, lievito madre vivo, fritti freschi, bibite artigianali, spedizione a domicilio e ritiro in negozio.">
+  <meta name="theme-color" content="#f7f6f1">
+  <meta property="og:title" content="Antico Forno Madre | Panetteria, pizzeria e rosticceria">
+  <meta property="og:description" content="Pane lento, pizze in teglia e rosticceria calda, in 5 sedi o a casa tua.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/sfondo.jpg">
+  <title>Forno Madre | Panetteria e rosticceria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" href="Antico Forno Madre Logo A.png" type="image/png">
+  <link rel="apple-touch-icon" href="Antico Forno Madre Logo A.png">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Young+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="salta-contenuto" href="#contenuto">Vai al contenuto principale</a>
+  <div class="barra-lettura" aria-hidden="true"></div>
+  <div id="sfondo" aria-hidden="true"></div>
+  <div class="grana" aria-hidden="true"></div>
+
+  <header class="barra">
+    <a class="logo" href="#" aria-label="Antico Forno Madre - Torna alla home">
+      <img class="logo-img" src="Antico Forno Madre Logo A.png" alt="Logo Antico Forno Madre">
+      <span>Antico Forno Madre</span>
+    </a>
+    <nav aria-label="Navigazione principale">
+      <a href="#storia">Filosofia</a>
+      <a href="#processo">Produzione</a>
+      <a href="#bottega">Bottega</a>
+      <a href="#spedizioni">Spedizioni</a>
+      <a href="#sedi">Le sedi</a>
+      <a href="#faq">Domande</a>
+    </nav>
+    <button id="apri-carrello" class="btn chiaro num" type="button" aria-haspopup="dialog">
+      <span>Carrello</span>
+      <span class="badge-conta" id="conta" aria-live="polite">0</span>
+    </button>
+  </header>
+
+  <main id="contenuto" tabindex="-1">
+    <section class="hero">
+      <div class="hero-testo">
+        <h1>Pane lento,<br><em>rosticceria calda</em></h1>
+        <br> <br>
+        <div class="azioni">
+          <a class="btn" href="#bottega">Ordina ora</a>
+          <a class="btn chiaro" href="#sedi">Trova la tua sede</a>
+        </div>
+        <ul class="pillole-valore" aria-label="Punti di forza">
+          <li>24–36h di maturazione</li>
+          <li>Spedizione gratis da 40 €</li>
+          <li>5 forni sul territorio</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+          <img src="pagnotta2.png" alt="" decoding="async">
+      </div>
+    </section>
+
+    <div class="nastro" aria-hidden="true">
+      <div class="nastro-traccia">
+        <span>Farine macinate a pietra</span><b>✦</b>
+        <span>Lievitazione 36 ore</span><b>✦</b>
+        <span>Pizze in teglia &amp; fritti caldi</span><b>✦</b>
+        <span>Bibite artigianali italiane</span><b>✦</b>
+        <span>Spedizione termica 24–48h</span><b>✦</b>
+        <span>Farine macinate a pietra</span><b>✦</b>
+        <span>Lievitazione 36 ore</span><b>✦</b>
+        <span>Pizze in teglia &amp; fritti caldi</span><b>✦</b>
+        <span>Bibite artigianali italiane</span><b>✦</b>
+        <span>Spedizione termica 24–48h</span><b>✦</b>
+      </div>
+    </div>
+
+    <section id="storia" class="storia" aria-labelledby="titolo-storia">
+      <div class="storia-grid rivela">
+        <div>
+          <p class="occhiello">Il nostro metodo</p>
+          <h2 id="titolo-storia">Il tempo è il nostro ingrediente principale</h2>
+          <p>Dalla cura quotidiana della pasta madre nata in laboratorio fino alla cottura su pietra, ogni prodotto nasce senza additivi né scorciatoie. Crediamo nel profumo della crosta spessa, nella mollica digeribile e nella cucina di casa pronta da portare in tavola.</p>
+        </div>
+        <div class="metriche">
+          <div class="metrica rivela" style="--d: 1">
+            <strong class="num">36h</strong>
+            <span>Maturazione lenta degli impasti</span>
+          </div>
+          <div class="metrica rivela" style="--d: 2">
+            <strong class="num">5</strong>
+            <span>Forni aperti 7 giorni su 7</span>
+          </div>
+          <div class="metrica rivela" style="--d: 3">
+            <strong class="num">38</strong>
+            <span>Specialità fresche ogni giorno</span>
+          </div>
+          <div class="metrica rivela" style="--d: 4">
+            <strong class="num">24h</strong>
+            <span>Dalla sfornata alla spedizione</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="processo" class="processo" aria-labelledby="titolo-processo">
+      <div class="intestazione-sezione rivela">
+        <div>
+          <p class="occhiello">Dentro il laboratorio</p>
+          <h2 id="titolo-processo">Dal grano vivo alla crosta dorata</h2>
+        </div>
+      </div>
+
+      <div class="griglia-processo">
+        <article class="card-processo grande rivela" style="--d: 1">
+          <div class="media-processo" style="--t1: #d9a95b; --t2: #7a4a24;">
+            <img src="panettiere.jpeg" alt="La lavorazione del pane nel laboratorio" loading="lazy" decoding="async">
+            <div class="placeholder-scena" aria-hidden="true">
+              <span class="forma-scena f-s1"></span>
+              <span class="badge-video">Foto laboratorio</span>
+            </div>
+            <span class="step-pill num">01 · Ore 04:00</span>
+          </div>
+          <div class="testo-processo">
+            <h3>Rinfresco del lievito madre</h3>
+            <p>Ogni alba risvegliamo la nostra pasta madre con acqua pura e farina macinata a pietra, mantenendola viva e profumata giorno dopo giorno.</p>
+          </div>
+        </article>
+
+        <article class="card-processo rivela" style="--d: 2">
+          <div class="media-processo" style="--t1: #e6d5b8; --t2: #a9713d;">
+            <img src="Maturazione.jpeg" alt="Impasti in maturazione" loading="lazy" decoding="async">
+            <div class="placeholder-scena" aria-hidden="true">
+              <span class="forma-scena f-s2"></span>
+            </div>
+            <span class="step-pill num">02 · 36 ore</span>
+          </div>
+          <div class="testo-processo">
+            <h3>Lenta maturazione</h3>
+            <p>Gli impasti riposano a temperatura controllata per sviluppare aromi complessi e una digeribilità naturale.</p>
+          </div>
+        </article>
+
+        <article class="card-processo rivela" style="--d: 3">
+          <div class="media-processo" style="--t1: #c8974f; --t2: #6e4a30;">
+            <img src="Taglio.jpeg" alt="Formatura a mano" loading="lazy" decoding="async">
+            <div class="placeholder-scena" aria-hidden="true">
+              <span class="forma-scena f-s3"></span>
+            </div>
+            <span class="step-pill num">03 · A mano</span>
+          </div>
+          <div class="testo-processo">
+            <h3>Formatura e tagli</h3>
+            <p>Ogni pagnotta, focaccia e pezzo di rosticceria viene lavorato a mano dai nostri panettieri sul banco in legno.</p>
+          </div>
+        </article>
+
+        <article class="card-processo rivela" style="--d: 4">
+          <div class="media-processo" style="--t1: #c0553a; --t2: #542f14;">
+            <img src="Cottura.jpeg" alt="Cottura su pietra" loading="lazy" decoding="async">
+            <div class="placeholder-scena" aria-hidden="true">
+              <span class="forma-scena f-s4"></span>
+            </div>
+            <span class="step-pill num">04 · 250°C</span>
+          </div>
+          <div class="testo-processo">
+            <h3>Cottura su pietra</h3>
+            <p>Il calore diretto regala croste croccanti e dorate, mentre il vapore custodisce la morbidezza della mollica.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="bottega" aria-labelledby="titolo-bottega">
+      <div class="intestazione-sezione rivela">
+        <div>
+          <p class="occhiello">Selezione quotidiana</p>
+          <h2 id="titolo-bottega">La bottega</h2>
+        </div>
+        <p id="conteggio-risultati" class="meta-risultati num" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="controlli-bottega rivela">
+        <div class="riga-controlli">
+          <div class="campo-cerca">
+            <input id="cerca" type="search" placeholder="Cerca pane, pizza, arancini, bibite…" aria-label="Cerca un prodotto" autocomplete="off">
+          </div>
+          <label class="controllo-compatta">
+            <span class="sr-only">Ordina prodotti</span>
+            <select id="ordina-prodotti" aria-label="Ordina prodotti">
+              <option value="consigliati">Ordine: bottega</option>
+              <option value="prezzo-asc">Prezzo: crescente</option>
+              <option value="prezzo-desc">Prezzo: decrescente</option>
+              <option value="nome">Nome: A–Z</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="filtri-riga">
+          <div class="filtri" id="filtri-categoria" role="group" aria-label="Filtra per categoria">
+            <button type="button" data-filtro="tutti" aria-pressed="true">Tutti <span class="cnt num"></span></button>
+            <button type="button" data-filtro="pane" aria-pressed="false">Pane e focacce <span class="cnt num"></span></button>
+            <button type="button" data-filtro="pizze" aria-pressed="false">Pizze <span class="cnt num"></span></button>
+            <button type="button" data-filtro="fritti" aria-pressed="false">Fritti <span class="cnt num"></span></button>
+            <button type="button" data-filtro="rosticceria" aria-pressed="false">Rosticceria <span class="cnt num"></span></button>
+            <button type="button" data-filtro="dolci" aria-pressed="false">Dolci <span class="cnt num"></span></button>
+            <button type="button" data-filtro="bibite" aria-pressed="false">Bibite <span class="cnt num"></span></button>
+          </div>
+          <div class="filtri allergeni-filtro" role="group" aria-label="Filtra per allergeni">
+            <button type="button" data-allergene="tutti" aria-pressed="true">Tutti gli allergeni</button>
+            <button type="button" data-allergene="no-latte" aria-pressed="false">Senza latte</button>
+            <button type="button" data-allergene="no-uova" aria-pressed="false">Senza uova</button>
+          </div>
+        </div>
+      </div>
+
+      <noscript>
+        <p class="stato-vuoto">Attiva JavaScript per filtrare il catalogo e gestire il carrello online.</p>
+      </noscript>
+      <div id="prodotti"></div>
+      <div id="vuoto-box" class="stato-vuoto-box" hidden>
+        <p id="vuoto" class="stato-vuoto" role="status" aria-live="polite"></p>
+        <button id="reset-filtri" class="btn chiaro" type="button">Reimposta filtri</button>
+      </div>
+    </section>
+
+    <section id="spedizioni" class="fascia" aria-labelledby="titolo-spedizioni">
+      <div class="rivela">
+        <p class="occhiello occhiello-chiaro">Spedizione protetta</p>
+        <h2 id="titolo-spedizioni">Dal forno a casa tua</h2>
+        <ol>
+          <li class="rivela" style="--d: 1">
+            <span class="passo num" aria-hidden="true">01</span>
+            <h3>Ordini</h3>
+            <p>Entro le 14:00 prepariamo il pacco per la partenza del giorno dopo.</p>
+          </li>
+          <li class="rivela" style="--d: 2">
+            <span class="passo num" aria-hidden="true">02</span>
+            <h3>Confezioniamo</h3>
+            <p>Carta alimentare traspirante, sottovuoto e borsa termica per i freschi.</p>
+          </li>
+          <li class="rivela" style="--d: 3">
+            <span class="passo num" aria-hidden="true">03</span>
+            <h3>Ricevi</h3>
+            <p>Consegna in 24–48 ore. Gratuita sopra i 40 €, altrimenti 7,90 €.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="sedi" aria-labelledby="titolo-sedi">
+      <div class="rivela">
+        <div class="intestazione-sezione">
+          <div>
+            <p class="occhiello">Presidio locale</p>
+            <h2 id="titolo-sedi">Cinque sedi, lo stesso lievito</h2>
+          </div>
+          <p class="meta-risultati">Seleziona un forno per orari, indicazioni e servizi</p>
+        </div>
+
+        <div class="sedi-layout">
+          <div id="elenco-sedi" class="lista-sedi" role="tablist" aria-label="Scegli una sede"></div>
+          <article id="scheda-sede" class="scheda-sede-card" aria-live="polite"></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="titolo-faq">
+      <div class="rivela">
+        <p class="occhiello">Informazioni utili</p>
+        <h2 id="titolo-faq">Domande frequenti</h2>
+        <div class="faq-lista">
+          <details>
+            <summary>Quanto costa la spedizione?</summary>
+            <p>7,90 €, gratuita da 40 €. Il ritiro in sede è sempre gratuito.</p>
+          </details>
+          <details>
+            <summary>Posso ritirare in negozio?</summary>
+            <p>Sì: nel carrello scegli “Ritiro in sede” e seleziona il forno che preferisci.</p>
+          </details>
+          <details>
+            <summary>Come conservo i prodotti freschi?</summary>
+            <p>Riponi i prodotti freschi e di rosticceria in frigorifero appena arrivano, seguendo le indicazioni in etichetta. Il pane dura morbido 3–4 giorni in un sacchetto di cotone o carta.</p>
+          </details>
+          <details>
+            <summary>Come faccio con le allergie?</summary>
+            <p>Consulta gli allergeni di ogni prodotto e contattaci prima di ordinare. In laboratorio sono possibili contaminazioni crociate.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-col">
+      <p class="logo">
+        <img class="logo-img" src="Antico Forno Madre Logo B.png" alt="Logo Antico Forno Madre">
+        <br>
+        <span>Antico Forno Madre</span>
+      </p>
+      <p>Panetteria, pizzeria e rosticceria artigianale dal lievito vivo.</p>
+      <p class="footer-meta">Ragione sociale · P. IVA 00000000000 · Via Esempio 1, Città</p>
+      <p class="footer-link">
+        <a href="privacy.html">Privacy</a> ·
+        <a href="cookie.html">Cookie</a> ·
+        <a href="termini.html">Termini di vendita</a>
+      </p>
+    </div>
+
+    <div class="footer-newsletter">
+      <h3>Sfornate &amp; novità</h3>
+      <p>Ricevi gli orari delle edizioni stagionali e i dolci delle feste.</p>
+      <form id="form-newsletter" class="newsletter-form" novalidate>
+        <label class="sr-only" for="email-newsletter">La tua email</label>
+        <input id="email-newsletter" type="email" placeholder="nome@esempio.it" required>
+        <button class="btn chiaro" type="submit">Iscriviti</button>
+      </form>
+      <p id="esito-newsletter" class="esito-newsletter" role="status" aria-live="polite"></p>
+    </div>
+  </footer>
+
+  <button id="torna-su" class="torna-su" type="button" aria-label="Torna in cima" hidden>↑</button>
+  <p id="notifica" role="status" aria-live="polite"></p>
+
+  <dialog id="modale-prodotto" aria-labelledby="mp-titolo">
+    <div class="dialog-testa">
+      <div>
+        <p id="mp-categoria" class="occhiello"></p>
+        <h2 id="mp-titolo"></h2>
+      </div>
+      <button id="mp-chiudi" class="icona-chiudi" type="button" aria-label="Chiudi scheda prodotto">×</button>
+    </div>
+    <div class="mp-corpo">
+      <div id="mp-forma" class="forma mp-forma" aria-hidden="true"></div>
+      <div class="mp-info">
+        <p id="mp-descrizione" class="mp-desc"></p>
+        <div class="mp-dettagli">
+          <p><strong>Formato:</strong> <span id="mp-peso"></span></p>
+          <p><strong>Allergeni:</strong> <span id="mp-allergeni"></span></p>
+        </div>
+        <div class="mp-azioni">
+          <strong id="mp-prezzo" class="num mp-prezzo"></strong>
+          <button id="mp-aggiungi" class="btn" type="button">Aggiungi al carrello</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="carrello" aria-labelledby="titolo-carrello">
+    <div class="dialog-testa">
+      <div>
+        <h2 id="titolo-carrello">Il tuo carrello</h2>
+        <p id="sottotitolo-carrello" class="dialog-sub"></p>
+      </div>
+      <button id="chiudi-x" class="icona-chiudi" type="button" aria-label="Chiudi carrello">×</button>
+    </div>
+
+    <ul id="righe" class="num"></ul>
+
+    <div class="opzioni-consegna">
+      <label>
+        Consegna
+        <select id="modo">
+          <option value="casa">Spedizione a casa</option>
+          <option value="ritiro">Ritiro in sede</option>
+        </select>
+      </label>
+      <label id="campo-ritiro" hidden>
+        Sede di ritiro
+        <select id="ritiro"></select>
+      </label>
+      <div class="griglia-campi">
+        <label>
+          Nome o referente
+          <input id="cliente-nome" type="text" autocomplete="name" placeholder="Es. Giulia Rossi">
+        </label>
+        <label>
+          Telefono o email
+          <input id="cliente-contatto" type="text" autocomplete="email" placeholder="giulia@esempio.it">
+        </label>
+      </div>
+      <label>
+        Note per il forno (opzionale)
+        <input id="cliente-note" type="text" placeholder="Es. taglio a fette, citofono…">
+      </label>
+    </div>
+
+    <div id="riepilogo" class="riepilogo num"></div>
+
+    <div id="soglia">
+      <span class="num"></span>
+      <progress max="4000" value="0" aria-label="Avanzamento verso la spedizione gratuita"></progress>
+    </div>
+
+    <div class="dialog-azioni">
+      <button id="ordina" class="btn" type="button">Invia richiesta demo</button>
+      <button id="svuota" class="btn chiaro" type="button">Svuota</button>
+      <button id="chiudi" class="btn chiaro" type="button">Continua</button>
+    </div>
+    <p id="avviso" role="status" aria-live="polite"></p>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
