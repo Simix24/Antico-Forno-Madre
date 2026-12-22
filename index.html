@@ -2,20 +2,21 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="Panetteria, pizzeria e rosticceria artigianale con 5 sedi, lievito madre vivo, fritti freschi, bibite artigianali, spedizione a domicilio e ritiro in negozio.">
   <meta name="theme-color" content="#f7f6f1">
   <meta property="og:title" content="Antico Forno Madre | Panetteria, pizzeria e rosticceria">
   <meta property="og:description" content="Pane lento, pizze in teglia e rosticceria calda, in 5 sedi o a casa tua.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="img/sfondo.jpg">
-  <title>Forno Madre | Panetteria e rosticceria</title>
+  <title>Antico Forno Madre | Panetteria e rosticceria</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="icon" href="Antico Forno Madre Logo A.png" type="image/png">
   <link rel="apple-touch-icon" href="Antico Forno Madre Logo A.png">
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Young+Serif&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
   <a class="salta-contenuto" href="#contenuto">Vai al contenuto principale</a>
@@ -45,8 +46,9 @@
   <main id="contenuto" tabindex="-1">
     <section class="hero">
       <div class="hero-testo">
+        <p class="occhiello">Dal 1984 · Lievito madre vivo</p>
         <h1>Pane lento,<br><em>rosticceria calda</em></h1>
-        <br> <br>
+        <p class="hero-lead">Farine macinate a pietra, 36 ore di maturazione naturale e la cucina della tradizione pronta da portare in tavola.</p>
         <div class="azioni">
           <a class="btn" href="#bottega">Ordina ora</a>
           <a class="btn chiaro" href="#sedi">Trova la tua sede</a>
@@ -55,11 +57,13 @@
           <li>24–36h di maturazione</li>
           <li>Spedizione gratis da 40 €</li>
           <li>5 forni sul territorio</li>
+          <li>Spedizione in massimo 24 ore</li>
         </ul>
       </div>
 
       <div class="hero-visual" aria-hidden="true">
-          <img src="pagnotta2.png" alt="" decoding="async">
+        <div class="alone-forno"></div>
+        <img class="pane" src="pagnotta2.png" alt="" fetchpriority="high" decoding="async">
       </div>
     </section>
 
@@ -118,10 +122,6 @@
         <article class="card-processo grande rivela" style="--d: 1">
           <div class="media-processo" style="--t1: #d9a95b; --t2: #7a4a24;">
             <img src="panettiere.jpeg" alt="La lavorazione del pane nel laboratorio" loading="lazy" decoding="async">
-            <div class="placeholder-scena" aria-hidden="true">
-              <span class="forma-scena f-s1"></span>
-              <span class="badge-video">Foto laboratorio</span>
-            </div>
             <span class="step-pill num">01 · Ore 04:00</span>
           </div>
           <div class="testo-processo">
@@ -133,9 +133,6 @@
         <article class="card-processo rivela" style="--d: 2">
           <div class="media-processo" style="--t1: #e6d5b8; --t2: #a9713d;">
             <img src="Maturazione.jpeg" alt="Impasti in maturazione" loading="lazy" decoding="async">
-            <div class="placeholder-scena" aria-hidden="true">
-              <span class="forma-scena f-s2"></span>
-            </div>
             <span class="step-pill num">02 · 36 ore</span>
           </div>
           <div class="testo-processo">
@@ -147,9 +144,6 @@
         <article class="card-processo rivela" style="--d: 3">
           <div class="media-processo" style="--t1: #c8974f; --t2: #6e4a30;">
             <img src="Taglio.jpeg" alt="Formatura a mano" loading="lazy" decoding="async">
-            <div class="placeholder-scena" aria-hidden="true">
-              <span class="forma-scena f-s3"></span>
-            </div>
             <span class="step-pill num">03 · A mano</span>
           </div>
           <div class="testo-processo">
@@ -161,9 +155,6 @@
         <article class="card-processo rivela" style="--d: 4">
           <div class="media-processo" style="--t1: #c0553a; --t2: #542f14;">
             <img src="Cottura.jpeg" alt="Cottura su pietra" loading="lazy" decoding="async">
-            <div class="placeholder-scena" aria-hidden="true">
-              <span class="forma-scena f-s4"></span>
-            </div>
             <span class="step-pill num">04 · 250°C</span>
           </div>
           <div class="testo-processo">
@@ -263,7 +254,7 @@
 
         <div class="sedi-layout">
           <div id="elenco-sedi" class="lista-sedi" role="tablist" aria-label="Scegli una sede"></div>
-          <article id="scheda-sede" class="scheda-sede-card" aria-live="polite"></article>
+          <article id="scheda-sede" class="scheda-sede-card" role="tabpanel" aria-live="polite"></article>
         </div>
       </div>
     </section>
@@ -296,9 +287,8 @@
 
   <footer>
     <div class="footer-col">
-      <p class="logo">
+      <p class="logo logo-footer">
         <img class="logo-img" src="Antico Forno Madre Logo B.png" alt="Logo Antico Forno Madre">
-        <br>
         <span>Antico Forno Madre</span>
       </p>
       <p>Panetteria, pizzeria e rosticceria artigianale dal lievito vivo.</p>
@@ -323,7 +313,7 @@
   </footer>
 
   <button id="torna-su" class="torna-su" type="button" aria-label="Torna in cima" hidden>↑</button>
-  <p id="notifica" role="status" aria-live="polite"></p>
+  <p id="notifica" popover="manual" role="status" aria-live="polite"></p>
 
   <dialog id="modale-prodotto" aria-labelledby="mp-titolo">
     <div class="dialog-testa">
@@ -339,6 +329,7 @@
         <p id="mp-descrizione" class="mp-desc"></p>
         <div class="mp-dettagli">
           <p><strong>Formato:</strong> <span id="mp-peso"></span></p>
+          <p><strong>Preparazione:</strong> <span id="mp-cottura"></span></p>
           <p><strong>Allergeni:</strong> <span id="mp-allergeni"></span></p>
         </div>
         <div class="mp-azioni">
@@ -361,13 +352,24 @@
     <ul id="righe" class="num"></ul>
 
     <div class="opzioni-consegna">
-      <label>
-        Consegna
-        <select id="modo">
-          <option value="casa">Spedizione a casa</option>
-          <option value="ritiro">Ritiro in sede</option>
-        </select>
-      </label>
+      <div class="griglia-campi">
+        <label>
+          Consegna
+          <select id="modo">
+            <option value="casa">Spedizione a casa</option>
+            <option value="ritiro">Ritiro in sede</option>
+          </select>
+        </label>
+        <label>
+          Momento
+          <select id="fascia-oraria">
+            <option value="Spedizione 24–48h">Spedizione 24–48h</option>
+            <option value="Mattina (8:00–11:30)">Mattina (8:00–11:30)</option>
+            <option value="Pranzo (12:30–14:30)">Pranzo (12:30–14:30)</option>
+            <option value="Cena (18:30–20:30)">Cena (18:30–20:30)</option>
+          </select>
+        </label>
+      </div>
       <label id="campo-ritiro" hidden>
         Sede di ritiro
         <select id="ritiro"></select>
@@ -383,8 +385,8 @@
         </label>
       </div>
       <label>
-        Note per il forno (opzionale)
-        <input id="cliente-note" type="text" placeholder="Es. taglio a fette, citofono…">
+        Note per il forno o allergie (opzionale)
+        <input id="cliente-note" type="text" placeholder="Es. taglio a fette, citofono, no posate…">
       </label>
     </div>
 
@@ -400,6 +402,7 @@
       <button id="svuota" class="btn chiaro" type="button">Svuota</button>
       <button id="chiudi" class="btn chiaro" type="button">Continua</button>
     </div>
+    <p class="nota-allergie">In laboratorio sono possibili contaminazioni crociate: verifica sempre con il forno in caso di allergie severe.</p>
     <p id="avviso" role="status" aria-live="polite"></p>
   </dialog>
 
